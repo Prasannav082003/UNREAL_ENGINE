@@ -1,0 +1,141 @@
+{
+  "job_id": "nightrenderfinaltest",
+  "project_id": 30,
+  "gallery_id": 30,
+  "user_id": 30,
+  "render_quality": "4K",
+  "process_start_time": "2026-02-26T22:08:07.641889",
+  "process_end_time": "2026-02-26T22:10:41.104259",
+  "total_duration_seconds": 153.462,
+  "assets": {
+    "used_assets": [
+      {
+        "url": "https://zrealtystoragedev.blob.core.windows.net/glb-assets/Sofa/Classic_Sofa/Classic_Sofa_HP.glb",
+        "name": "Classic_Sofa_HP.glb",
+        "local_path": "C:\\Zlendo2026\\4k_Unreal_Engine_v1\\asset_downloads\\fdcf3ac2_Classic_Sofa_HP.glb",
+        "cached": true
+      },
+      {
+        "url": "https://zrealtystoragedev.blob.core.windows.net/textures/LowResolution/Fabric/Fabric009/Fabric009_LR_BaseColor.png",
+        "name": "Fabric009_LR_BaseColor.png",
+        "local_path": "C:\\Zlendo2026\\4k_Unreal_Engine_v1\\asset_downloads\\db608c1a_Fabric009_HR_BaseColor.png",
+        "cached": true
+      },
+      {
+        "url": "https://zrealtystoragedev.blob.core.windows.net/textures/LowResolution/Fabric/Fabric009/Fabric009_LR_NormalDX.png",
+        "name": "Fabric009_LR_NormalDX.png",
+        "local_path": "C:\\Zlendo2026\\4k_Unreal_Engine_v1\\asset_downloads\\6ea7d4f0_Fabric009_HR_NormalDX.png",
+        "cached": true
+      },
+      {
+        "url": "https://zrealtystoragedev.blob.core.windows.net/glb-assets/Window/Windows/Minimalistic_Window_HP.glb",
+        "name": "Minimalistic_Window_HP.glb",
+        "local_path": "C:\\Zlendo2026\\4k_Unreal_Engine_v1\\asset_downloads\\05dff6b9_Minimalistic_Window_HP.glb",
+        "cached": true
+      },
+      {
+        "url": "https://zrealtystoragedev.blob.core.windows.net/textures/LowResolution/Fabric/Fabric009/Fabric009_LR_Roughness.png",
+        "name": "Fabric009_LR_Roughness.png",
+        "local_path": "C:\\Zlendo2026\\4k_Unreal_Engine_v1\\asset_downloads\\87f23f0d_Fabric009_HR_Roughness.png",
+        "cached": true
+      },
+      {
+        "url": "https://zrealtystoragedev.blob.core.windows.net/textures/LowResolution/Wood/MetalFrame/4K_metal_frame_4_LR_ambientocclusion.png",
+        "name": "4K_metal_frame_4_LR_ambientocclusion.png",
+        "local_path": "C:\\Zlendo2026\\4k_Unreal_Engine_v1\\asset_downloads\\6cba69cd_4K_metal_frame_4_HR_ambientocclusion.png",
+        "cached": true
+      },
+      {
+        "url": "https://zrealtystoragedev.blob.core.windows.net/textures/LowResolution/Wood/Wood%20floor%20/Wood091A_4K-PNG_LR_Color.jpg",
+        "name": "Wood091A_4K-PNG_LR_Color.jpg",
+        "local_path": "C:\\Zlendo2026\\4k_Unreal_Engine_v1\\asset_downloads\\86bd02ef_Wood091A_4K-PNG_HR_Color.jpg",
+        "cached": true
+      },
+      {
+        "url": "https://zrealtystoragedev.blob.core.windows.net/textures/LowResolution/Wood/MetalFrame/4K_metal_frame_4_LR_roughness.png",
+        "name": "4K_metal_frame_4_LR_roughness.png",
+        "local_path": "C:\\Zlendo2026\\4k_Unreal_Engine_v1\\asset_downloads\\255950a4_4K_metal_frame_4_HR_roughness.png",
+        "cached": true
+      },
+      {
+        "url": "https://zrealtystoragedev.blob.core.windows.net/glb-assets/Door/SlidingDoor/SlidingDoor_HP.glb",
+        "name": "SlidingDoor_HP.glb",
+        "local_path": "C:\\Zlendo2026\\4k_Unreal_Engine_v1\\asset_downloads\\5540c428_SlidingDoor_HP.glb",
+        "cached": true
+      },
+      {
+        "url": "https://zrealtystoragedev.blob.core.windows.net/textures/LowResolution/Wood/MetalFrame/4K_metal_frame_4_LR_basecolor.png",
+        "name": "4K_metal_frame_4_LR_basecolor.png",
+        "local_path": "C:\\Zlendo2026\\4k_Unreal_Engine_v1\\asset_downloads\\b4cf7c68_4K_metal_frame_4_HR_basecolor.png",
+        "cached": true
+      },
+      {
+        "url": "https://zrealtystoragedev.blob.core.windows.net/textures/LowResolution/Wood/MetalFrame/4K_metal_frame_4_LR_normal.png",
+        "name": "4K_metal_frame_4_LR_normal.png",
+        "local_path": "C:\\Zlendo2026\\4k_Unreal_Engine_v1\\asset_downloads\\a15cc565_4K_metal_frame_4_HR_normal.png",
+        "cached": true
+      },
+      {
+        "url": "https://zrealtystoragedev.blob.core.windows.net/glb-assets/Bed/Country_Bed/Country_Bed_HP.glb",
+        "name": "Country_Bed_HP.glb",
+        "local_path": "C:\\Zlendo2026\\4k_Unreal_Engine_v1\\asset_downloads\\527ff1a2_Country_Bed_HP.glb",
+        "cached": true
+      }
+    ],
+    "total_count": 12
+  },
+  "timings": {
+    "asset_download_time_seconds": 64.344,
+    "glb_creation_time_seconds": 71.953,
+    "python_script_creation_time_seconds": 0.015,
+    "render_time_seconds": 78.235
+  },
+  "status": "completed",
+  "render_type": "IMAGE",
+  "glb_size_bytes": 38699548,
+  "error": null,
+  "camera": {
+    "threejs_coordinates": null,
+    "unreal_coordinates": null,
+    "video_frames": []
+  },
+  "unreal_render_settings": null,
+  "interrupts": [],
+  "status_updates": [
+    {
+      "step": "asset_processing",
+      "status": "InProgress(1)",
+      "duration_seconds": 0.063,
+      "status_code": 400,
+      "timestamp": "2026-02-26T22:08:07.720357"
+    },
+    {
+      "step": "generating_glb",
+      "status": "InProgress(1)",
+      "duration_seconds": 0.078,
+      "status_code": 400,
+      "timestamp": "2026-02-26T22:08:07.749741"
+    },
+    {
+      "step": "applying_camera",
+      "status": "InProgress(1)",
+      "duration_seconds": 0.062,
+      "status_code": 400,
+      "timestamp": "2026-02-26T22:09:19.733679"
+    },
+    {
+      "step": "camera_lighting_setup",
+      "status": "InProgress(1)",
+      "duration_seconds": 0.062,
+      "status_code": 400,
+      "timestamp": "2026-02-26T22:09:19.780818"
+    },
+    {
+      "step": "rendering",
+      "status": "InProgress(1)",
+      "duration_seconds": 0.063,
+      "status_code": 400,
+      "timestamp": "2026-02-26T22:09:19.816491"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "job_id": "godott1",
+  "project_id": 30,
+  "gallery_id": 30,
+  "user_id": 30,
+  "render_quality": "4k",
+  "process_start_time": "2026-02-27T04:18:15.919595",
+  "process_end_time": "2026-02-27T04:19:54.623905",
+  "total_duration_seconds": 98.704,
+  "assets": {
+    "used_assets": [
+      {
+        "url": "https://zrealtystoragedev.blob.core.windows.net/glb-assets/Sofa/Double_Seater_Sofa/Nordic_Sofa_HP.glb",
+        "name": "Nordic_Sofa_HP.glb",
+        "local_path": "C:\\Zlendo2026\\4k_Unreal_Engine_v1\\asset_downloads\\5a17030c_Nordic_Sofa_HP.glb",
+        "cached": true
+      }
+    ],
+    "total_count": 1
+  },
+  "timings": {
+    "asset_download_time_seconds": 0.813,
+    "glb_creation_time_seconds": 8.407,
+    "python_script_creation_time_seconds": 0.015,
+    "render_time_seconds": 87.11
+  },
+  "status": "completed",
+  "render_type": "VIDEO",
+  "glb_size_bytes": 0,
+  "error": null,
+  "camera": {
+    "threejs_coordinates": {
+      "position": {
+        "x": -216.8154,
+        "y": 80,
+        "z": 217.3563
+      },
+      "target": {
+        "x": -216.8154,
+        "y": 80,
+        "z": 17.3563
+      },
+      "rotation": {
+        "x": 1.5708,
+        "y": 0,
+        "z": 0
+      },
+      "fov": 50
+    },
+    "unreal_coordinates": null,
+    "video_frames": []
+  },
+  "unreal_render_settings": null,
+  "interrupts": [],
+  "status_updates": [
+    {
+      "step": "asset_processing",
+      "status": "InProgress(1)",
+      "duration_seconds": 0.062,
+      "status_code": 400,
+      "timestamp": "2026-02-27T04:18:16.002092"
+    },
+    {
+      "step": "generating_glb",
+      "status": "InProgress(1)",
+      "duration_seconds": 0.063,
+      "status_code": 400,
+      "timestamp": "2026-02-27T04:18:16.069725"
+    },
+    {
+      "step": "rendering",
+      "status": "InProgress(1)",
+      "duration_seconds": 0.063,
+      "status_code": 400,
+      "timestamp": "2026-02-27T04:18:24.636153"
+    }
+  ]
+}

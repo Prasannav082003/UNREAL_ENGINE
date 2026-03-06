@@ -1,0 +1,87 @@
+{
+  "job_id": "nightrenderfinaltest1",
+  "project_id": 30,
+  "gallery_id": 30,
+  "user_id": 30,
+  "render_quality": "4K",
+  "process_start_time": "2026-02-26T22:14:01.674378",
+  "process_end_time": "2026-02-26T22:15:31.396095",
+  "total_duration_seconds": 89.722,
+  "assets": {
+    "used_assets": [
+      {
+        "url": "https://zrealtystoragedev.blob.core.windows.net/textures/LowResolution/Wood/Wood%20floor%20/Wood091A_4K-PNG_LR_Color.jpg",
+        "name": "Wood091A_4K-PNG_LR_Color.jpg",
+        "local_path": "C:\\Zlendo2026\\4k_Unreal_Engine_v1\\asset_downloads\\86bd02ef_Wood091A_4K-PNG_HR_Color.jpg",
+        "cached": true
+      },
+      {
+        "url": "https://zrealtystoragedev.blob.core.windows.net/glb-assets/Door/Default_Opening/Opening/Opening_HP.glb",
+        "name": "Opening_HP.glb",
+        "local_path": "C:\\Zlendo2026\\4k_Unreal_Engine_v1\\asset_downloads\\9c82f6cd_Opening_HP.glb",
+        "cached": true
+      },
+      {
+        "url": "https://zrealtystoragedev.blob.core.windows.net/glb-assets/Sofa/Minimalist_Sofa/MinimalistSofa_HP.glb",
+        "name": "MinimalistSofa_HP.glb",
+        "local_path": "C:\\Zlendo2026\\4k_Unreal_Engine_v1\\asset_downloads\\dcf431d5_MinimalistSofa_HP.glb",
+        "cached": true
+      }
+    ],
+    "total_count": 3
+  },
+  "timings": {
+    "asset_download_time_seconds": 0.047,
+    "glb_creation_time_seconds": 24.531,
+    "python_script_creation_time_seconds": 0.016,
+    "render_time_seconds": 62.312
+  },
+  "status": "completed",
+  "render_type": "IMAGE",
+  "glb_size_bytes": 151436540,
+  "error": null,
+  "camera": {
+    "threejs_coordinates": null,
+    "unreal_coordinates": null,
+    "video_frames": []
+  },
+  "unreal_render_settings": null,
+  "interrupts": [],
+  "status_updates": [
+    {
+      "step": "asset_processing",
+      "status": "InProgress(1)",
+      "duration_seconds": 0.062,
+      "status_code": 400,
+      "timestamp": "2026-02-26T22:14:01.756429"
+    },
+    {
+      "step": "generating_glb",
+      "status": "InProgress(1)",
+      "duration_seconds": 0.063,
+      "status_code": 400,
+      "timestamp": "2026-02-26T22:14:01.763654"
+    },
+    {
+      "step": "applying_camera",
+      "status": "InProgress(1)",
+      "duration_seconds": 0.063,
+      "status_code": 400,
+      "timestamp": "2026-02-26T22:14:26.323310"
+    },
+    {
+      "step": "camera_lighting_setup",
+      "status": "InProgress(1)",
+      "duration_seconds": 0.078,
+      "status_code": 400,
+      "timestamp": "2026-02-26T22:14:26.355192"
+    },
+    {
+      "step": "rendering",
+      "status": "InProgress(1)",
+      "duration_seconds": 0.062,
+      "status_code": 400,
+      "timestamp": "2026-02-26T22:14:26.362218"
+    }
+  ]
+}

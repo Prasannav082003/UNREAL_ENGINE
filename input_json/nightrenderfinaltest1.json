@@ -1,0 +1,94 @@
+{
+  "floor_plan_data": "{\"unit\": \"m\", \"direction\": \"n\", \"directionangle\": 0, \"layers\": {\"layer-1\": {\"id\": \"layer-1\", \"altitude\": 0, \"order\": 0, \"opacity\": 1, \"name\": \"Ground Floor\", \"visible\": true, \"vertices\": {\"v-1772171792991-a2ibcs2a\": {\"id\": \"v-1772171792991-a2ibcs2a\", \"type\": \"\", \"prototype\": \"vertices\", \"name\": \"Vertex\", \"misc\": {}, \"selected\": false, \"properties\": {}, \"visible\": true, \"x\": -430.40007374214633, \"y\": -337.40007374214633, \"lines\": [\"l-1772171792991-6n6na2wm\", \"l-1772171792991-h0vdr2x0\"], \"areas\": [\"a-1772171792991-5bw5av3g\"], \"externalAreas\": []}, \"v-1772171792991-xjajnerf\": {\"id\": \"v-1772171792991-xjajnerf\", \"type\": \"\", \"prototype\": \"vertices\", \"name\": \"Vertex\", \"misc\": {}, \"selected\": false, \"properties\": {}, \"visible\": true, \"x\": 488.40007374214633, \"y\": -337.40007374214633, \"lines\": [\"l-1772171792991-h0vdr2x0\", \"l-1772171792991-5xxrzjtp\"], \"areas\": [\"a-1772171792991-5bw5av3g\"], \"externalAreas\": []}, \"v-1772171792991-6ckvt9uy\": {\"id\": \"v-1772171792991-6ckvt9uy\", \"type\": \"\", \"prototype\": \"vertices\", \"name\": \"Vertex\", \"misc\": {}, \"selected\": false, \"properties\": {}, \"visible\": true, \"x\": 488.40007374214633, \"y\": 269.40007374214633, \"lines\": [\"l-1772171792991-5xxrzjtp\", \"l-1772171792991-4uivf71g\"], \"areas\": [\"a-1772171792991-5bw5av3g\"], \"externalAreas\": []}, \"v-1772171792991-5an1bxwb\": {\"id\": \"v-1772171792991-5an1bxwb\", \"type\": \"\", \"prototype\": \"vertices\", \"name\": \"Vertex\", \"misc\": {}, \"selected\": false, \"properties\": {}, \"visible\": true, \"x\": -430.40007374214633, \"y\": 269.40007374214633, \"lines\": [\"l-1772171792991-4uivf71g\", \"l-1772171792991-6n6na2wm\"], \"areas\": [\"a-1772171792991-5bw5av3g\"], \"externalAreas\": []}}, \"lines\": {\"l-1772171792991-h0vdr2x0\": {\"id\": \"l-1772171792991-h0vdr2x0\", \"type\": \"wall\", \"prototype\": \"lines\", \"name\": \"Wall\", \"misc\": {\"_unitLength\": \"cm\"}, \"selected\": false, \"properties\": {\"height\": {\"length\": 304.8}, \"thickness\": {\"length\": 22.86}}, \"visible\": true, \"vertices\": [\"v-1772171792991-a2ibcs2a\", \"v-1772171792991-xjajnerf\"], \"holes\": [], \"asset_urls\": {\"inner\": {\"fallback_color\": \"#ffffff\", \"textures\": null}, \"outer\": {\"fallback_color\": \"#ffffff\", \"textures\": null}}}, \"l-1772171792991-5xxrzjtp\": {\"id\": \"l-1772171792991-5xxrzjtp\", \"type\": \"wall\", \"prototype\": \"lines\", \"name\": \"Wall\", \"misc\": {\"_unitLength\": \"cm\"}, \"selected\": false, \"properties\": {\"height\": {\"length\": 304.8}, \"thickness\": {\"length\": 22.86}}, \"visible\": true, \"vertices\": [\"v-1772171792991-xjajnerf\", \"v-1772171792991-6ckvt9uy\"], \"holes\": [], \"asset_urls\": {\"inner\": {\"fallback_color\": \"#ffffff\", \"textures\": null}, \"outer\": {\"fallback_color\": \"#ffffff\", \"textures\": null}}}, \"l-1772171792991-4uivf71g\": {\"id\": \"l-1772171792991-4uivf71g\", \"type\": \"wall\", \"prototype\": \"lines\", \"name\": \"Wall\", \"misc\": {\"_unitLength\": \"cm\"}, \"selected\": false, \"properties\": {\"height\": {\"length\": 304.8}, \"thickness\": {\"length\": 22.86}}, \"visible\": true, \"vertices\": [\"v-1772171792991-6ckvt9uy\", \"v-1772171792991-5an1bxwb\"], \"holes\": [\"h-1772171829594-1ud5vdkv\"], \"asset_urls\": {\"inner\": {\"fallback_color\": \"#ffffff\", \"textures\": null}, \"outer\": {\"fallback_color\": \"#ffffff\", \"textures\": null}}}, \"l-1772171792991-6n6na2wm\": {\"id\": \"l-1772171792991-6n6na2wm\", \"type\": \"wall\", \"prototype\": \"lines\", \"name\": \"Wall\", \"misc\": {\"_unitLength\": \"cm\"}, \"selected\": false, \"properties\": {\"height\": {\"length\": 304.8}, \"thickness\": {\"length\": 22.86}}, \"visible\": true, \"vertices\": [\"v-1772171792991-5an1bxwb\", \"v-1772171792991-a2ibcs2a\"], \"holes\": [], \"asset_urls\": {\"inner\": {\"fallback_color\": \"#ffffff\", \"textures\": null}, \"outer\": {\"fallback_color\": \"#ffffff\", \"textures\": null}}}}, \"holes\": {\"h-1772171829594-1ud5vdkv\": {\"id\": \"h-1772171829594-1ud5vdkv\", \"type\": \"Decorative\", \"prototype\": \"holes\", \"name\": \"OpeningWall\", \"misc\": {}, \"selected\": false, \"properties\": {\"width\": {\"length\": 462.29508196721315}, \"height\": {\"length\": 236}, \"thickness\": {\"length\": 10}, \"altitude\": {\"length\": 0}}, \"visible\": true, \"offset\": 0.4808135249936112, \"line\": \"l-1772171792991-4uivf71g\", \"asset_urls\": {\"assetId_3D\": 168, \"SVG_URL\": \"https://zrealtystoragedev.blob.core.windows.net/asset-library/Opening/OpeningWall/Svg_Opening%20door.svg\", \"OBJ_File_URL\": \"\", \"MTL_File_URL\": \"\", \"GLB_File_URL\": \"glb-assets/Door/Default_Opening/Opening/Opening_LP.glb\"}, \"materials\": {}, \"flipX\": false, \"flipZ\": false}}, \"areas\": {\"a-1772171792991-5bw5av3g\": {\"id\": \"a-1772171792991-5bw5av3g\", \"type\": \"area\", \"prototype\": \"areas\", \"name\": \"Room\", \"misc\": {}, \"selected\": false, \"properties\": {\"height\": {\"length\": 304.8}}, \"visible\": true, \"vertices\": [\"v-1772171792991-a2ibcs2a\", \"v-1772171792991-xjajnerf\", \"v-1772171792991-6ckvt9uy\", \"v-1772171792991-5an1bxwb\"], \"holes\": [], \"ceiling_properties\": {\"isvisible\": true, \"thickness\": 0, \"height\": 304.8, \"material\": {\"color\": \"#ffffff\", \"textureId\": null, \"mapUrl\": null, \"normalUrl\": null, \"roughnessUrl\": null, \"metalnessUrl\": null, \"repeat\": [1, 1], \"rotation\": 0, \"flipY\": false}}, \"floor_properties\": {\"isvisible\": true, \"thickness\": 0, \"height\": 0, \"material\": {\"color\": \"#f5f4f4\", \"textureId\": null, \"mapUrl\": null, \"normalUrl\": null, \"roughnessUrl\": null, \"metalnessUrl\": null, \"repeat\": [1, 1], \"rotation\": 0, \"flipY\": false}}}}, \"items\": {\"i-1772171820502-kd7i5r3v\": {\"id\": \"i-1772171820502-kd7i5r3v\", \"type\": \"Furniture\", \"prototype\": \"items\", \"name\": \"Minimalistic_Sofa\", \"misc\": {}, \"selected\": false, \"properties\": {\"width\": {\"length\": 230}, \"height\": {\"length\": 68.9}, \"depth\": {\"length\": 120}, \"altitude\": {\"length\": 0}}, \"visible\": true, \"x\": 15.155666801929863, \"y\": 54.667191649557914, \"rotation\": 0, \"mounting_type\": \"general\", \"asset_urls\": {\"assetId_3D\": 152, \"OBJ_File_URL\": \"\", \"MTL_File_URL\": \"\", \"GLB_File_URL\": \"glb-assets/Sofa/Minimalist_Sofa/MinimalistSofa_LP.glb\", \"SVG_URL\": \"https://zrealtystoragedev.blob.core.windows.net/asset-library/Sofas/Minimalistic_Sofa/Svg_MinimalisticSofa.svg\"}, \"materials\": {}}}, \"externalAreas\": {}, \"structures\": {}, \"selected\": {\"vertices\": [], \"lines\": [], \"holes\": [], \"areas\": [], \"items\": [], \"externalAreas\": [], \"structures\": []}}, \"layer-2\": {\"id\": \"layer-2\", \"name\": \"First Floor\", \"altitude\": 300, \"order\": 1, \"opacity\": 1, \"visible\": true, \"vertices\": {\"v-1772171855931-0\": {\"id\": \"v-1772171855931-0\", \"type\": \"vertex\", \"prototype\": \"vertices\", \"name\": \"Vertex\", \"misc\": {}, \"selected\": false, \"properties\": {}, \"visible\": true, \"x\": -431.8538727272729, \"y\": -341.8137454545455, \"lines\": [\"l-1772171855930-1oaxibv3\", \"l-1772171862068-naxa7iro\"], \"areas\": [\"a-1772171862073-t6ywgwd0\"]}, \"v-1772171855931-1\": {\"id\": \"v-1772171855931-1\", \"type\": \"vertex\", \"prototype\": \"vertices\", \"name\": \"Vertex\", \"misc\": {}, \"selected\": false, \"properties\": {}, \"visible\": true, \"x\": 486.3279454545452, \"y\": -341.8137454545455, \"lines\": [\"l-1772171855930-1oaxibv3\", \"l-1772171858482-no3uwwtk\"], \"areas\": [\"a-1772171862073-t6ywgwd0\"]}, \"v-1772171858483-1\": {\"id\": \"v-1772171858483-1\", \"type\": \"vertex\", \"prototype\": \"vertices\", \"name\": \"Vertex\", \"misc\": {}, \"selected\": false, \"properties\": {}, \"visible\": true, \"x\": 486.3279454545452, \"y\": 261.82261818181814, \"lines\": [\"l-1772171858482-no3uwwtk\", \"l-1772171860342-7qi2wg9x\"], \"areas\": [\"a-1772171862073-t6ywgwd0\"]}, \"v-1772171860344-1\": {\"id\": \"v-1772171860344-1\", \"type\": \"vertex\", \"prototype\": \"vertices\", \"name\": \"Vertex\", \"misc\": {}, \"selected\": false, \"properties\": {}, \"visible\": true, \"x\": -431.8538727272729, \"y\": 261.82261818181814, \"lines\": [\"l-1772171860342-7qi2wg9x\", \"l-1772171862068-naxa7iro\"], \"areas\": [\"a-1772171862073-t6ywgwd0\"]}}, \"lines\": {\"l-1772171855930-1oaxibv3\": {\"id\": \"l-1772171855930-1oaxibv3\", \"type\": \"wall\", \"prototype\": \"lines\", \"name\": \"Wall\", \"misc\": {\"_unitLength\": \"m\"}, \"selected\": false, \"properties\": {\"height\": {\"length\": 304.8}, \"thickness\": {\"length\": 22.86}, \"textureA\": \"Brick\", \"textureB\": \"Brick\"}, \"visible\": true, \"vertices\": [\"v-1772171855931-0\", \"v-1772171855931-1\"], \"holes\": [], \"inner_properties\": {\"material\": {\"color\": \"#999999\", \"repeat\": [1, 1]}}, \"outer_properties\": {\"material\": {\"color\": \"#D92C27\", \"repeat\": [1, 1], \"mapUrl\": \"\", \"normalUrl\": \"\", \"roughnessUrl\": \"\", \"metalnessUrl\": \"\", \"aoUrl\": \"\", \"emissionUrl\": \"\", \"displacementUrl\": \"\"}}}, \"l-1772171858482-no3uwwtk\": {\"id\": \"l-1772171858482-no3uwwtk\", \"type\": \"wall\", \"prototype\": \"lines\", \"name\": \"Wall\", \"misc\": {\"_unitLength\": \"m\"}, \"selected\": false, \"properties\": {\"height\": {\"length\": 304.8}, \"thickness\": {\"length\": 22.86}, \"textureA\": \"Brick\", \"textureB\": \"Brick\"}, \"visible\": true, \"vertices\": [\"v-1772171855931-1\", \"v-1772171858483-1\"], \"holes\": [], \"inner_properties\": {\"material\": {\"color\": \"#999999\", \"repeat\": [1, 1]}}, \"outer_properties\": {\"material\": {\"color\": \"#D92C27\", \"repeat\": [1, 1], \"mapUrl\": \"\", \"normalUrl\": \"\", \"roughnessUrl\": \"\", \"metalnessUrl\": \"\", \"aoUrl\": \"\", \"emissionUrl\": \"\", \"displacementUrl\": \"\"}}}, \"l-1772171860342-7qi2wg9x\": {\"id\": \"l-1772171860342-7qi2wg9x\", \"type\": \"wall\", \"prototype\": \"lines\", \"name\": \"Wall\", \"misc\": {\"_unitLength\": \"m\"}, \"selected\": false, \"properties\": {\"height\": {\"length\": 304.8}, \"thickness\": {\"length\": 22.86}, \"textureA\": \"Brick\", \"textureB\": \"Brick\"}, \"visible\": true, \"vertices\": [\"v-1772171858483-1\", \"v-1772171860344-1\"], \"holes\": [], \"inner_properties\": {\"material\": {\"color\": \"#999999\", \"repeat\": [1, 1]}}, \"outer_properties\": {\"material\": {\"color\": \"#D92C27\", \"repeat\": [1, 1], \"mapUrl\": \"\", \"normalUrl\": \"\", \"roughnessUrl\": \"\", \"metalnessUrl\": \"\", \"aoUrl\": \"\", \"emissionUrl\": \"\", \"displacementUrl\": \"\"}}}, \"l-1772171862068-naxa7iro\": {\"id\": \"l-1772171862068-naxa7iro\", \"type\": \"wall\", \"prototype\": \"lines\", \"name\": \"Wall\", \"misc\": {\"_unitLength\": \"m\"}, \"selected\": false, \"properties\": {\"height\": {\"length\": 304.8}, \"thickness\": {\"length\": 22.86}, \"textureA\": \"Brick\", \"textureB\": \"Brick\"}, \"visible\": true, \"vertices\": [\"v-1772171860344-1\", \"v-1772171855931-0\"], \"holes\": [], \"inner_properties\": {\"material\": {\"color\": \"#999999\", \"repeat\": [1, 1]}}, \"outer_properties\": {\"material\": {\"color\": \"#D92C27\", \"repeat\": [1, 1], \"mapUrl\": \"\", \"normalUrl\": \"\", \"roughnessUrl\": \"\", \"metalnessUrl\": \"\", \"aoUrl\": \"\", \"emissionUrl\": \"\", \"displacementUrl\": \"\"}}}}, \"holes\": {}, \"areas\": {\"a-1772171862073-t6ywgwd0\": {\"id\": \"a-1772171862073-t6ywgwd0\", \"type\": \"area\", \"prototype\": \"areas\", \"name\": \"Room\", \"misc\": {}, \"selected\": false, \"properties\": {\"texture\": \"none\", \"height\": {\"length\": 0}}, \"visible\": true, \"vertices\": [\"v-1772171855931-0\", \"v-1772171855931-1\", \"v-1772171858483-1\", \"v-1772171860344-1\"], \"holes\": [], \"ceiling_properties\": {\"isvisible\": true, \"height\": 300, \"thickness\": 1, \"material\": {\"color\": \"ffffff\", \"repeat\": [1, 1], \"rotation\": 0, \"flipY\": false}}, \"floor_properties\": {\"isvisible\": true, \"height\": 0, \"thickness\": 10, \"material\": {\"mapUrl\": \"https://zrealtystoragedev.blob.core.windows.net/textures/LowResolution/Wood/Wood%20floor%20/Wood091A_4K-PNG_LR_Color.jpg\", \"normalUrl\": \"\", \"roughnessUrl\": \"\", \"metalnessUrl\": \"\", \"color\": \"ffffff\", \"aoUrl\": \"\", \"emissionUrl\": \"\", \"displacementUrl\": \"\", \"repeat\": [1, 1], \"rotation\": 0, \"flipY\": false}}}}, \"items\": {}, \"externalAreas\": {}, \"structures\": {}, \"selected\": {\"vertices\": [], \"lines\": [], \"holes\": [], \"areas\": [], \"items\": [], \"externalAreas\": [], \"structures\": []}}}, \"grids\": {}, \"selectedLayer\": \"layer-2\", \"groups\": {}, \"width\": 1363.1076986536798, \"height\": 1363.1076986536798, \"meta\": {\"export_timestamp\": \"2026-02-27T05:56:32.991Z\", \"format_version\": \"2.1\", \"generated_by\": \"Site_Area_Generator\", \"session_id\": 1772171792991}, \"guides\": {\"horizontal\": {}, \"vertical\": {}, \"circular\": {}}, \"undoStack\": [], \"redoStack\": [], \"showAllFloors\": true}",
+  "blender_script": "\nimport bpy\nimport bmesh\nfrom mathutils import Vector, Euler\n\n# Clear existing camera and target\nif \"Camera\" in bpy.data.objects:\n    bpy.data.objects.remove(bpy.data.objects[\"Camera\"], do_unlink=True)\nif \"CameraTarget\" in bpy.data.objects:\n    bpy.data.objects.remove(bpy.data.objects[\"CameraTarget\"], do_unlink=True)\n\n# Create camera\nbpy.ops.object.camera_add()\ncamera = bpy.context.object\ncamera.name = \"Camera\"\n\n# Set camera properties\ncamera.location = (-0.5604426804700298, -15.934475612506205, 4.138539002254497)\ncamera.rotation_euler = (-1.474310692256941, 0, 2.915454701188523)\ncamera.rotation_mode = 'XYZ'\ncamera.data.type = 'PERSP'\ncamera.data.lens_unit = 'FOV'\ncamera.data.lens = 60\ncamera.data.clip_start = 0.1\ncamera.data.clip_end = 450\ncamera.data.sensor_width = 32\ncamera.data.sensor_height = 18\ncamera.data.sensor_fit = 'AUTO'\ncamera.data.shift_x = 0\ncamera.data.shift_y = 0\n\n# Create camera target (Empty object)\nbpy.ops.object.empty_add(type='PLAIN_AXES')\ntarget = bpy.context.object\ntarget.name = \"CameraTarget\"\ntarget.location = (-0.34444245127190853, -5.98098690108173, 3.1997065504656255)\ntarget.rotation_euler = (0, 0, 0)\ntarget.empty_display_size = 1\n\n# Set camera to track target\ncamera.constraints.new(type='TRACK_TO')\ncamera.constraints[\"Track To\"].target = target\ncamera.constraints[\"Track To\"].track_axis = 'TRACK_NEGATIVE_Z'\ncamera.constraints[\"Track To\"].up_axis = 'UP_Y'\n\n# Set camera as active camera\nbpy.context.scene.camera = camera\n\nprint(\"Camera setup complete!\")\nprint(f\"Camera location: {camera.location}\")\nprint(f\"Camera rotation: {camera.rotation_euler}\")\nprint(f\"Target location: {target.location}\")\nprint(f\"Camera FOV: {camera.data.lens}\")\n",
+  "fov": 45.0,
+  "directional_light": {
+    "intensity": 2.5,
+    "position": {
+      "x": -0.5859374999999913,
+      "y": 70.71067811865474,
+      "z": -54.773178118654755
+    },
+    "color": {
+      "r": 1.0,
+      "g": 0.9386857284565036,
+      "b": 0.7991027380100881
+    },
+    "target": {
+      "x": -0.5859375,
+      "y": 0.0,
+      "z": 15.9375
+    },
+    "cast_shadow": true
+  },
+  "ambient_light": {
+    "intensity": 0.1
+  },
+  "aspect_ratio": "16:9",
+  "render_quality": "4K",
+  "timestamp": 1772172199146,
+  "hdri_filename": "kloppenheim_06_puresky_4k.exr",
+  "threejs_camera": {
+    "position": {
+      "x": -0.5604426804700298,
+      "y": 4.138539002254497,
+      "z": 15.934475612506205
+    },
+    "rotation": {
+      "x": -0.09404371658370331,
+      "y": -0.021601702893897436,
+      "z": -0.0020373534352239233
+    },
+    "target": {
+      "x": -0.34444245127190853,
+      "y": 3.1997065504656255,
+      "z": 5.98098690108173
+    },
+    "fov": 60,
+    "near": 0.1,
+    "far": 450
+  },
+  "blender_camera": {
+    "location": [
+      -0.5604426804700298,
+      -15.934475612506205,
+      4.138539002254497
+    ],
+    "rotation_euler": [
+      -1.474310692256941,
+      0,
+      2.915454701188523
+    ],
+    "rotation_mode": "XYZ",
+    "type": "PERSP",
+    "lens_unit": "FOV",
+    "lens": 60,
+    "clip_start": 0.1,
+    "clip_end": 450,
+    "sensor_width": 32,
+    "sensor_height": 18,
+    "sensor_fit": "AUTO",
+    "shift_x": 0,
+    "shift_y": 0
+  },
+  "blender_target": {
+    "location": [
+      -0.34444245127190853,
+      -5.98098690108173,
+      3.1997065504656255
+    ],
+    "rotation_euler": [
+      0,
+      0,
+      0
+    ],
+    "rotation_mode": "XYZ",
+    "type": "EMPTY",
+    "empty_display_type": "PLAIN_AXES",
+    "empty_display_size": 1
+  },
+  "enable_status_updates": true,
+  "day_render": false,
+  "coordinate_system": "right_handed_y_up",
+  "target_coordinate_system": "right_handed_z_up"
+}
